@@ -1,0 +1,8 @@
+;; Config for the callgraph tool (~/source/callgraph).
+;;
+;;   bb callgraph ~/source/paredit.hx --strict
+;;
+;; Output lands at callgraph.html in the repo root and is gitignored.
+{;; Helix invokes these callbacks from its event loop, so no caller for them
+ ;; exists in this repo. Functions registering one are flagged in the graph.
+ :callback-prefixes ["enqueue-thread-local-callback"]}
